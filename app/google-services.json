@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "488939299312",
+    "firebase_url": "https://craytech99-default-rtdb.firebaseio.com",
+    "project_id": "craytech99",
+    "storage_bucket": "craytech99.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488939299312:android:e2bc2f710dc47b13f6fd35",
+        "android_client_info": {
+          "package_name": "com.kyutiemigs.CrayTech"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9AKMkFtKz5dPOL87ijKQjYG4uZptmHCE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
